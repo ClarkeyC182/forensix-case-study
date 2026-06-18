@@ -1,0 +1,10 @@
+# Never commit secrets or local cruft
+.env
+.env.*
+*.local
+.streamlit/secrets.toml
+secrets.toml
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
