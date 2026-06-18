@@ -49,7 +49,7 @@ This is a finance product, so a hallucinated number isn't a bug — it's a liabi
 
 ## Honest status
 
-- **Live in production**, solo-built, ~[X] months.
+- **Live in production**, built solo, end-to-end.
 - **292 automated tests** passing (tax calcs across every supported region, the guard layer, exports).
 - Pre-revenue, in go-to-market. I built the product *and* the engineering rigour around it on my own.
 
@@ -66,4 +66,4 @@ I'm **Liam Clarke** — a self-taught builder with a finance & project-managemen
 
 I care about three things: shipping things that actually work, AI output you can *trust* (guardrails beat demos), and clear communication.
 
-📫 liam@forensix.app · [LinkedIn](https://www.linkedin.com/) <!-- add your LinkedIn URL -->
+📫 liam@forensix.app
