@@ -63,4 +63,4 @@ I'm **Liam Clarke** — a commercial-finance & bid professional in aerospace/def
 
 I care about three things: shipping things that actually work, AI output you can *trust* (guardrails beat demos), and clear communication.
 
-📫 liam@forensix.app
+📫 liam@forensix.app · [LinkedIn](https://www.linkedin.com/in/liammjclarke/) · [GitHub](https://github.com/ClarkeyC182)
